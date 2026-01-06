@@ -150,3 +150,5 @@ firefox_profile/
 
 target/coverage
 target/*-report.*
+
+private/
